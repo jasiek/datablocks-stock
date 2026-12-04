@@ -2,7 +2,7 @@
 
 Daily snapshot of every 3.5" SATA drive in
 [datablocks.dev/collections/3-5-inch-hard-drives](https://datablocks.dev/collections/3-5-inch-hard-drives).
-Focus: white-label and recertified drives, 8–14 TB. Last snapshot **2026-12-04 20:01 UTC** (1 snapshots so far).
+Focus: white-label and recertified drives, 8–14 TB. Last snapshot **2026-12-04 22:38 UTC** (2 snapshots so far).
 
 ![8–14 TB stock](charts/focus.png)
 
@@ -50,7 +50,7 @@ Focus: white-label and recertified drives, 8–14 TB. Last snapshot **2026-12-04
 | 4 | Recertified | [ST4000NM000C](https://datablocks.dev/products/seagate-exos-4-tb-sata-recertified-hard-drive-st4000nm000c) | 199.99 | 97 |  |  |  | 2026-12-04 |
 | 6 | Recertified | [ST6000NM000C](https://datablocks.dev/products/seagate-exos-6-tb-sata-recertified-hard-drive-st6000nm000c) | 239.99 | 22 |  |  |  | 2026-12-04 |
 | 6 | Recertified | [ST6000NM001C](https://datablocks.dev/products/seagate-exos-6-tb-sata-recertified-hard-drive-st6000nm001c) | 239.99 | 37 |  |  |  | 2026-12-04 |
-| 18 | Recertified | [ST18000NM002C](https://datablocks.dev/products/seagate-exos-18-tb-sata-recertified-hard-drive-st20000nm002c) | 599.99 | 82 |  |  |  | 2026-12-04 |
+| 18 | Recertified | [ST18000NM002C](https://datablocks.dev/products/seagate-exos-18-tb-sata-recertified-hard-drive-st20000nm002c) | 599.99 | 78 |  |  |  | 2026-12-04 |
 | 26 | Recertified | [ST26000NM001C](https://datablocks.dev/products/seagate-exos-26-tb-sata-recertified-hard-drive-st26000nm001c) | 879.99 | 60 |  |  |  | 2026-12-04 |
 | 28 | Recertified | [ST28000NM001C](https://datablocks.dev/products/seagate-exos-28-tb-sata-recertified-hard-drive-st28000nm001c) | 929.99 | 140 |  |  |  | 2026-12-04 |
 
