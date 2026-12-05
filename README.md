@@ -2,7 +2,7 @@
 
 Daily snapshot of every 3.5" SATA drive in
 [datablocks.dev/collections/3-5-inch-hard-drives](https://datablocks.dev/collections/3-5-inch-hard-drives).
-Focus: white-label and recertified drives, 8–14 TB. Last snapshot **2026-12-05 08:46 UTC** (3 snapshots so far).
+Focus: white-label and recertified drives, 8–14 TB. Last snapshot **2026-12-05 11:41 UTC** (4 snapshots so far).
 
 ![8–14 TB stock](charts/focus.png)
 
