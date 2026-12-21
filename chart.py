@@ -165,6 +165,19 @@ def sku_table(rows):
     return out, last
 
 
+def per_gb(x):
+    """Price per GB, decimal (1 TB = 1000 GB, as drives are marketed)."""
+    try:
+        return float(x["price"]) / (x["cap"] * 1000) if x["cap"] else None
+    except (TypeError, ValueError):
+        return None
+
+
+def fmt_gb(x):
+    v = per_gb(x)
+    return "" if v is None else f"€{v:.4f}"
+
+
 def fmt_d(v):
     return "" if v is None else (f"+{v}" if v > 0 else str(v))
 
@@ -172,13 +185,13 @@ def fmt_d(v):
 def write_readme(table, last, n_snaps):
     stamp = last.strftime("%Y-%m-%d %H:%M UTC")
     def rows_md(items):
-        lines = ["| TB | Kind | SKU | € | In stock | Δ 1d | Δ 7d | Sells out in | Last in stock (UTC) |",
-                 "|---:|---|---|---:|---:|---:|---:|---|---|"]
+        lines = ["| TB | Kind | SKU | € | €/GB | In stock | Δ 1d | Δ 7d | Sells out in | Last in stock (UTC) |",
+                 "|---:|---|---|---:|---:|---:|---:|---:|---|---|"]
         for x in items:
             stock = ("?" if x["n"] is None else str(x["n"])) if x["avail"] else "sold out"
             li = x["last_in"].strftime("%Y-%m-%d") if x["last_in"] else "—"
             lines.append(f"| {x['cap']:g} | {KIND_LABEL[x['kind']]} | "
-                         f"[{x['sku']}](https://datablocks.dev/products/{x['handle']}) | {x['price']} | "
+                         f"[{x['sku']}](https://datablocks.dev/products/{x['handle']}) | {x['price']} | {fmt_gb(x)} | "
                          f"{stock} | {fmt_d(x['d1'])} | {fmt_d(x['d7'])} | {x['eta']} | {li} |")
         return "\n".join(lines)
     focus = [x for x in table if x["focus"]]
@@ -203,6 +216,7 @@ Focus: white-label and recertified drives, 8–14 TB. Last snapshot **{stamp}** 
 
 Raw data: [`data/snapshots.csv`](data/snapshots.csv) (one row per SKU per snapshot; `stock` is the
 unit count shown on the product page, 0 when sold out, blank if the page showed no number).
+€/GB is the listed price divided by decimal capacity (1 TB = 1000 GB).
 "Sells out in" extrapolates the last 7 days' decline.
 """
     open(os.path.join(HERE, "README.md"), "w").write(md)
@@ -212,7 +226,7 @@ unit count shown on the product page, 0 when sold out, blank if the page showed 
     lines = [f"datablocks.dev SATA 3.5\" — {stamp}"]
     if fin:
         lines.append("8–14 TB in stock: " + "; ".join(
-            f"{x['cap']:g}TB {KIND_LABEL[x['kind']].lower()} {x['sku']} €{x['price']}: "
+            f"{x['cap']:g}TB {KIND_LABEL[x['kind']].lower()} {x['sku']} €{x['price']} ({fmt_gb(x)}/GB): "
             f"{'?' if x['n'] is None else x['n']} units"
             + (f" ({fmt_d(x['d1'])} 1d)" if x['d1'] is not None else "") for x in fin))
     else:
