@@ -2,7 +2,7 @@
 
 Daily snapshot of every 3.5" SATA drive in
 [datablocks.dev/collections/3-5-inch-hard-drives](https://datablocks.dev/collections/3-5-inch-hard-drives).
-Focus: white-label and recertified drives, 8–14 TB. Last snapshot **2026-12-31 11:40 UTC** (30 snapshots so far).
+Focus: white-label and recertified drives, 8–14 TB. Last snapshot **2027-01-01 11:40 UTC** (31 snapshots so far).
 
 ![8–14 TB stock](charts/focus.png)
 
@@ -11,7 +11,7 @@ Focus: white-label and recertified drives, 8–14 TB. Last snapshot **2026-12-31
 | TB | Kind | SKU | € | €/GB | In stock | Δ 1d | Δ 7d | Sells out in | Last in stock (UTC) |
 |---:|---|---|---:|---:|---:|---:|---:|---|---|
 | 8 | Recertified | [ST8000NM001C](https://datablocks.dev/products/seagate-exos-8-tb-sata-recertified-hard-drive-st8000nm001c) | 289.99 | €0.0362 | sold out | 0 | 0 |  | — |
-| 8 | Recertified | [ST8000NM017B](https://datablocks.dev/products/seagate-exos-7e10-8-tb-sata-recertified-hard-drive-st8000nm017b) | 289.99 | €0.0362 | 18 | -3 | -33 | ~4 d | 2026-12-31 |
+| 8 | Recertified | [ST8000NM017B](https://datablocks.dev/products/seagate-exos-7e10-8-tb-sata-recertified-hard-drive-st8000nm017b) | 289.99 | €0.0362 | 16 | -2 | -35 | ~3 d | 2027-01-01 |
 | 8 | Recertified | [ST8000NT001](https://datablocks.dev/products/seagate-ironwolf-pro-8-tb-sata-recertified-hard-drive-st8000nt001) | 289.99 | €0.0362 | sold out | 0 | 0 |  | — |
 | 8 | Recertified | [ST8000VN004](https://datablocks.dev/products/seagate-ironwolf-8-tb-sata-recertified-hard-drive-st8000vn004) | 289.99 | €0.0362 | sold out | 0 | 0 |  | — |
 | 8 | White label | [ST8000NM000D](https://datablocks.dev/products/seagate-exos-x20-8-tb-sata-white-label-hard-drive) | 139.99 | €0.0175 | sold out | 0 | 0 |  | — |
@@ -47,13 +47,13 @@ Focus: white-label and recertified drives, 8–14 TB. Last snapshot **2026-12-31
 
 | TB | Kind | SKU | € | €/GB | In stock | Δ 1d | Δ 7d | Sells out in | Last in stock (UTC) |
 |---:|---|---|---:|---:|---:|---:|---:|---|---|
-| 4 | Recertified | [ST4000NM000C](https://datablocks.dev/products/seagate-exos-4-tb-sata-recertified-hard-drive-st4000nm000c) | 199.99 | €0.0500 | 95 | 0 | -1 | ~665 d | 2026-12-31 |
-| 6 | Recertified | [ST6000NM000C](https://datablocks.dev/products/seagate-exos-6-tb-sata-recertified-hard-drive-st6000nm000c) | 239.99 | €0.0400 | 21 | 0 | 0 |  | 2026-12-31 |
-| 6 | Recertified | [ST6000NM001C](https://datablocks.dev/products/seagate-exos-6-tb-sata-recertified-hard-drive-st6000nm001c) | 239.99 | €0.0400 | 26 | 0 | -5 | ~36 d | 2026-12-31 |
-| 18 | Recertified | [ST18000NM002C](https://datablocks.dev/products/seagate-exos-18-tb-sata-recertified-hard-drive-st20000nm002c) | 599.99 | €0.0333 | 18 | 0 | -4 | ~32 d | 2026-12-31 |
-| 20 | Recertified | [ST20000NM002C](https://datablocks.dev/products/seagate-exos-20-tb-sata-recertified-hard-drive-st20000nm002c) | 689.99 | €0.0345 | 96 | 0 | 0 |  | 2026-12-31 |
-| 26 | Recertified | [ST26000NM001C](https://datablocks.dev/products/seagate-exos-26-tb-sata-recertified-hard-drive-st26000nm001c) | 879.99 | €0.0338 | 56 | 0 | 0 |  | 2026-12-31 |
-| 28 | Recertified | [ST28000NM001C](https://datablocks.dev/products/seagate-exos-28-tb-sata-recertified-hard-drive-st28000nm001c) | 929.99 | €0.0332 | 139 | 0 | -1 | ~973 d | 2026-12-31 |
+| 4 | Recertified | [ST4000NM000C](https://datablocks.dev/products/seagate-exos-4-tb-sata-recertified-hard-drive-st4000nm000c) | 199.99 | €0.0500 | 95 | 0 | -1 | ~665 d | 2027-01-01 |
+| 6 | Recertified | [ST6000NM000C](https://datablocks.dev/products/seagate-exos-6-tb-sata-recertified-hard-drive-st6000nm000c) | 239.99 | €0.0400 | 21 | 0 | 0 |  | 2027-01-01 |
+| 6 | Recertified | [ST6000NM001C](https://datablocks.dev/products/seagate-exos-6-tb-sata-recertified-hard-drive-st6000nm001c) | 239.99 | €0.0400 | 26 | 0 | -5 | ~36 d | 2027-01-01 |
+| 18 | Recertified | [ST18000NM002C](https://datablocks.dev/products/seagate-exos-18-tb-sata-recertified-hard-drive-st20000nm002c) | 599.99 | €0.0333 | 18 | 0 | -1 | ~126 d | 2027-01-01 |
+| 20 | Recertified | [ST20000NM002C](https://datablocks.dev/products/seagate-exos-20-tb-sata-recertified-hard-drive-st20000nm002c) | 689.99 | €0.0345 | 96 | 0 | 0 |  | 2027-01-01 |
+| 26 | Recertified | [ST26000NM001C](https://datablocks.dev/products/seagate-exos-26-tb-sata-recertified-hard-drive-st26000nm001c) | 879.99 | €0.0338 | 56 | 0 | 0 |  | 2027-01-01 |
+| 28 | Recertified | [ST28000NM001C](https://datablocks.dev/products/seagate-exos-28-tb-sata-recertified-hard-drive-st28000nm001c) | 929.99 | €0.0332 | 138 | -1 | -2 | ~483 d | 2027-01-01 |
 
 Raw data: [`data/snapshots.csv`](data/snapshots.csv) (one row per SKU per snapshot; `stock` is the
 unit count shown on the product page, 0 when sold out, blank if the page showed no number).
